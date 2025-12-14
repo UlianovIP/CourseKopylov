@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8976722a-2224-4209-9a81-adee31b707b1">
+  <producedTypes>
+    <objectType typeId="af9ebfce-899a-4ffa-a0b4-a1d849eaae45" valueTypeId="fca4debb-cf8b-4bd8-8f08-de78541ae9b8"/>
+    <refType typeId="ed0437f8-4020-4b09-a816-ef6922659109" valueTypeId="d969907e-677c-4e57-a034-efaf97e8c19b"/>
+    <selectionType typeId="a7819a88-83e3-4e12-aca0-ab2dc5077193" valueTypeId="355a0a80-33ae-466c-ba2a-0e383e365387"/>
+    <listType typeId="53e5d629-aab1-488b-b6cf-c25ee7676118" valueTypeId="24c36c0f-d5f9-43cf-8e58-1773a883f25a"/>
+    <managerType typeId="ee1da520-3545-41d6-a4d9-3d92551ee560" valueTypeId="4e00d835-ede1-4157-98bd-311400b75c95"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="96e9c9d6-3d0b-434c-9af4-a365887676bd">
+    <name>Производитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Производитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Производители</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
