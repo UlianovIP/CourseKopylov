@@ -40,4 +40,5 @@
   </languages>
   <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Производители</catalogs>
+  <documents>Document.КадровыйПеревод</documents>
 </mdclass:Configuration>
